@@ -1,8 +1,8 @@
 ### 🕹️ Navigation
 
 [[Home | 🏠 Home]]
-[[Guía Rápida | � Getting Started]]
-[[Comandos | ⌨️ Commands]]
-[[Referencias | 📚 API]]
+[[Configuración | � Configuracion]]
+[[Comandos | ⌨️ Comandos]]
+[[Referencias | 📚 Referencias]]
 
 ---
