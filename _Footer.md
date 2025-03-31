@@ -1,3 +1,3 @@
 ---
 
-<div style="text-align: right"><sub>Animaciones vt-100</sub></div>
+<div style="text-align: right"><h1>Animaciones vt-100</h1></div>
