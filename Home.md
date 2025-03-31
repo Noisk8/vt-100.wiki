@@ -5,7 +5,7 @@ Los terminales ANSI-ready deberían funcionar bien, aunque lo ideal es un Termin
 
 Los archivos en sí son simplemente texto con instrucciones de movimiento del cursor, borrando y eliminando los caracteres necesarios para aparecer animados. Suelen representar un largo proceso artesanal realizado por una sola persona para contar una historia. Algunos de estos archivos pueden datar de los años 60 y 70.
 
-# Análisis Técnico: Animaciones en Terminal con Archivos VT y el Comando PV
+## Análisis Técnico: Animaciones en Terminal con Archivos VT y el Comando PV
 
 ## 1. Introducción al Sistema VT-100
 
